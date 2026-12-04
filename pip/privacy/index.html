@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy and support for Pip, a client for your own OpenClaw.">
+<title>Privacy policy · Pip</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#fafaff;color:#202038;font:18px/1.65 system-ui,-apple-system,sans-serif}a{color:#5140ac;text-underline-offset:4px}a:focus-visible{outline:3px solid #7464cb;outline-offset:5px}header,main,footer{max-width:800px;margin:auto;padding:32px 24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #dedbec}.brand{font-size:30px;font-weight:800;text-decoration:none;color:#29223d}nav{display:flex;gap:24px;flex-wrap:wrap}h1{font-size:clamp(34px,7vw,54px);line-height:1.12;letter-spacing:-.035em;margin:26px 0}h2{font-size:24px;line-height:1.3;margin-top:48px}p{margin:18px 0}.intro{font-size:22px;color:#514b66}.note{border-left:4px solid #7464cb;background:#efedf8;padding:16px 20px;border-radius:0 12px 12px 0}.eyebrow{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#62567e}footer{font-size:15px;border-top:1px solid #dedbec;color:#5a536c}li{margin:12px 0}@media(max-width:420px){header{align-items:flex-start}nav{gap:12px;font-size:16px}}</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/pip/">Pip</a>
+<nav aria-label="Main navigation">
+<a href="/pip/privacy/">Privacy</a>
+<a href="/pip/support/">Support</a>
+</nav>
+</header>
+<main>
+<p class="eyebrow">Your data, explained</p>
+<h1>Privacy policy</h1>
+<p class="intro">Pip connects to the OpenClaw server you choose.</p>
+<section>
+<h2>Pip privacy policy — December 4, 2026</h2>
+<p>Pip is a free client for an OpenClaw server you choose. Ben Horowitz provides the app; the chosen server’s operator provides the assistant and selects its AI providers and connected tools. Pip does not provide a hosted assistant, central account, model proxy or device directory. This release is for a general audience; child use is not supported.</p>
+</section>
+<section>
+<h2>What stays on your device</h2>
+<p>Pip stores the server address, device credential and your sharing choice in the device’s secure Keychain. Saved messages, delivery states and replies are stored locally so they survive app restarts. Unsent text in the composer lasts for the current app session. Live captions are temporary. The release app does not save microphone recordings or voice trace files. Operating-system backups may retain app data according to your device settings.</p>
+</section>
+<section>
+<h2>What leaves your device</h2>
+<p>Pairing sends the invitation code and a newly generated device credential to the server you confirm. The server creates a device identifier and records your pairing and sharing agreement. After you agree to its data-sharing policy, messages, task context, voice transcripts and information used by connected tools may reach the operator and the recipients listed in that policy. During a call, microphone audio is sent directly to the OpenAI realtime service using a session credential supplied by your server. Ordinary network metadata, such as your IP address, is visible to services you contact. Do not connect or agree if you do not trust the operator or its policy.</p>
+</section>
+<section>
+<h2>Your choices and deletion</h2>
+<p>Pairing never starts the microphone. You start each conversation and can mute or end it. Calls have a ten-minute limit. iOS ends calls when backgrounded; Watch calls may continue in the background. Settings → Privacy, sharing &amp; deletion lets you withdraw sharing permission, delete this device’s Pip plugin records, or forget the local connection. Withdrawal stops new work here immediately and stops queued work on the server after confirmation. Work already dispatched may finish. Plugin deletion does not erase OpenClaw history, AI/provider records or backups: ask the operator to apply its stated deletion policy. If deletion cannot be confirmed, Pip displays an error and keeps new sharing stopped.</p>
+</section>
+<section>
+<h2>Retention and third-party services</h2>
+<p>Local saved messages remain until you delete their saved copy, delete this device’s Pip data, or forget the connection. The operator controls server, provider, tool and backup retention and must disclose it before sharing. Each device must agree again when that policy changes. The operator is responsible for choosing services that protect your information consistently with the stated policy and applicable requirements. The app developer cannot inspect or delete records on independently operated servers.</p>
+</section>
+<section>
+<h2>App developer and support data</h2>
+<p>The Pip app contains no advertising, tracking or developer analytics service and does not send your conversations to the app developer. If you email pip@benhorowitz.com, your email address and the information you choose to include are used to handle your request. Support correspondence remains in the support mailbox until deleted; you can request deletion at the same address, subject to records that must be kept by law. Apple may process App Store and optional diagnostic information under its own privacy terms. Do not include credentials or sensitive conversation contents in support messages.</p>
+</section>
+</main>
+<footer>© 2026 Ben Horowitz. Pip is proprietary software.<br>Contact <a href="mailto:pip@benhorowitz.com">pip@benhorowitz.com</a>.</footer>
+</body>
+</html>
